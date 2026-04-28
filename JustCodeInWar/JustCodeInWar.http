@@ -1,0 +1,6 @@
+@JustCodeInWar_HostAddress = http://localhost:5179
+
+GET {{JustCodeInWar_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
